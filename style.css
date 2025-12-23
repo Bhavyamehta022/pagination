@@ -1,0 +1,26 @@
+.card{
+    display: flex;
+    flex-direction: column;
+    border: 2px solid;
+    width: 150px;
+    height: 170px;
+}
+.card img{
+    width: 100px;
+    height: 100px;
+}
+.cardParent{
+    display: flex;
+    flex-wrap: wrap;
+}
+.pages{
+    margin: 10px;
+    text-align: center;
+}
+.pages span{
+    padding: 5px;
+    font-size: 30px;
+}
+.active{
+    background-color: aqua;
+}
